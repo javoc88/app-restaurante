@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">App Restaurante</string>
+    <string name="pastel_choclo">Pastel de Choclo</string>
+    <string name="cazuela">Cazuela</string>
+    <string name="precio_pastel_choclo">$12.000</string>
+    <string name="precio_cazuela">$10.000</string>
+    <string name="desc_pastel_choclo">Imagen de Pastel de Choclo</string>
+    <string name="desc_cazuela">Imagen de Cazuela chilena</string>
+    <string name="hint_cantidad">Cant.</string>
+    <string name="subtotal_cero">$0</string>
+    <string name="incluir_propina">Incluir propina (10%)</string>
+    <string name="total_sin_propina_label">Total sin propina</string>
+    <string name="propina_label">Propina (10%)</string>
+    <string name="total_final_label">Total a pagar</string>
+</resources>
